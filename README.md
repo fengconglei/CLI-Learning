@@ -19,3 +19,14 @@
 - `docs`：存放项目文档
 - `images`：存放图片和截图
 - `scripts`：存放脚本与自动化程序
+## 学习记录
+
+### Day 1（2026-07-20）
+
+今天完成：
+
+- 搭建 Cursor 开发环境
+- 学会 PowerShell 基础命令
+- 初始化 Git 仓库
+- 完成第一次 Git Commit
+- 成功同步到 GitHub
